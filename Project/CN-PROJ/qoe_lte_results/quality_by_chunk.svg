@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="70" y="42" font-family="Arial" font-size="25" font-weight="bold" fill="#162536">Selected video quality by chunk</text>
+<text x="70" y="68" font-family="Arial" font-size="14" fill="#526579">nABR-selected quality index; 0 is lowest and 7 is highest</text>
+<path d="M 80 105 V 525 H 1050" fill="none" stroke="#506070" stroke-width="1.5"/>
+<path d="M 80 525.0 H 1050" stroke="#e3e8ed"/>
+<text x="68" y="530.0" text-anchor="end" font-family="Arial" font-size="12" fill="#526579">0</text>
+<path d="M 80 465.0 H 1050" stroke="#e3e8ed"/>
+<text x="68" y="470.0" text-anchor="end" font-family="Arial" font-size="12" fill="#526579">1</text>
+<path d="M 80 405.0 H 1050" stroke="#e3e8ed"/>
+<text x="68" y="410.0" text-anchor="end" font-family="Arial" font-size="12" fill="#526579">2</text>
+<path d="M 80 345.0 H 1050" stroke="#e3e8ed"/>
+<text x="68" y="350.0" text-anchor="end" font-family="Arial" font-size="12" fill="#526579">3</text>
+<path d="M 80 285.0 H 1050" stroke="#e3e8ed"/>
+<text x="68" y="290.0" text-anchor="end" font-family="Arial" font-size="12" fill="#526579">4</text>
+<path d="M 80 225.0 H 1050" stroke="#e3e8ed"/>
+<text x="68" y="230.0" text-anchor="end" font-family="Arial" font-size="12" fill="#526579">5</text>
+<path d="M 80 165.0 H 1050" stroke="#e3e8ed"/>
+<text x="68" y="170.0" text-anchor="end" font-family="Arial" font-size="12" fill="#526579">6</text>
+<path d="M 80 105.0 H 1050" stroke="#e3e8ed"/>
+<text x="68" y="110.0" text-anchor="end" font-family="Arial" font-size="12" fill="#526579">7</text>
+<path d="M 80.0 525 v 5" stroke="#506070"/>
+<text x="80.0" y="549" text-anchor="middle" font-family="Arial" font-size="12" fill="#526579">0</text>
+<path d="M 277.4 525 v 5" stroke="#506070"/>
+<text x="277.4" y="549" text-anchor="middle" font-family="Arial" font-size="12" fill="#526579">23</text>
+<path d="M 466.3 525 v 5" stroke="#506070"/>
+<text x="466.3" y="549" text-anchor="middle" font-family="Arial" font-size="12" fill="#526579">45</text>
+<path d="M 663.7 525 v 5" stroke="#506070"/>
+<text x="663.7" y="549" text-anchor="middle" font-family="Arial" font-size="12" fill="#526579">68</text>
+<path d="M 852.6 525 v 5" stroke="#506070"/>
+<text x="852.6" y="549" text-anchor="middle" font-family="Arial" font-size="12" fill="#526579">90</text>
+<path d="M 1050.0 525 v 5" stroke="#506070"/>
+<text x="1050.0" y="549" text-anchor="middle" font-family="Arial" font-size="12" fill="#526579">113</text>
+<text x="565.0" y="580" text-anchor="middle" font-family="Arial" font-size="14" fill="#34495e">Chunk</text>
+<text transform="translate(24 315.0) rotate(-90)" text-anchor="middle" font-family="Arial" font-size="14" fill="#34495e">Quality level (0–7)</text>
+<polyline points="80.00,165.00 88.66,165.00 97.32,165.00 105.98,165.00 114.64,165.00 123.30,165.00 131.96,165.00 140.62,165.00 149.29,165.00 157.95,165.00 166.61,165.00 175.27,165.00 183.93,165.00 192.59,165.00 201.25,165.00 209.91,165.00 218.57,165.00 227.23,165.00 235.89,165.00 244.55,165.00 253.21,165.00 261.88,165.00 270.54,165.00 279.20,165.00 287.86,165.00 296.52,165.00 305.18,165.00 313.84,165.00 322.50,165.00 331.16,165.00 339.82,165.00 348.48,165.00 357.14,165.00 365.80,165.00 374.46,165.00 383.12,165.00 391.79,165.00 400.45,165.00 409.11,165.00 417.77,165.00 426.43,165.00 435.09,165.00 443.75,165.00 452.41,165.00 461.07,165.00 469.73,165.00 478.39,165.00 487.05,165.00 495.71,165.00 504.38,165.00 513.04,165.00 521.70,165.00 530.36,165.00 539.02,165.00 547.68,165.00 556.34,165.00 565.00,165.00 573.66,165.00 582.32,165.00 590.98,165.00 599.64,165.00 608.30,165.00 616.96,165.00 625.62,165.00 634.29,165.00 642.95,165.00 651.61,165.00 660.27,165.00 668.93,165.00 677.59,165.00 686.25,165.00 694.91,165.00 703.57,165.00 712.23,165.00 720.89,165.00 729.55,165.00 738.21,165.00 746.88,165.00 755.54,165.00 764.20,165.00 772.86,165.00 781.52,165.00 790.18,165.00 798.84,165.00 807.50,165.00 816.16,165.00 824.82,165.00 833.48,165.00 842.14,165.00 850.80,165.00 859.46,165.00 868.12,165.00 876.79,165.00 885.45,165.00 894.11,165.00 902.77,165.00 911.43,165.00 920.09,165.00 928.75,165.00 937.41,165.00 946.07,165.00 954.73,165.00 963.39,165.00 972.05,165.00 980.71,165.00 989.38,165.00 998.04,165.00 1006.70,165.00 1015.36,165.00 1024.02,165.00 1032.68,165.00 1041.34,165.00 1050.00,165.00" fill="none" stroke="#6b5bb5" stroke-width="3" stroke-linejoin="round"/>
+</svg>

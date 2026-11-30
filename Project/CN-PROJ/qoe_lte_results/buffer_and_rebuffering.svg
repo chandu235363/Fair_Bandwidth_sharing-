@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="70" y="42" font-family="Arial" font-size="25" font-weight="bold" fill="#162536">Buffer level and rebuffering</text>
+<text x="70" y="68" font-family="Arial" font-size="14" fill="#526579">Buffer after each chunk; red bars show stall duration for that chunk</text>
+<path d="M 80 105 V 525 H 1050" fill="none" stroke="#506070" stroke-width="1.5"/>
+<path d="M 80 525.0 H 1050" stroke="#e3e8ed"/>
+<text x="68" y="530.0" text-anchor="end" font-family="Arial" font-size="12" fill="#526579">0</text>
+<path d="M 80 441.0 H 1050" stroke="#e3e8ed"/>
+<text x="68" y="446.0" text-anchor="end" font-family="Arial" font-size="12" fill="#526579">88</text>
+<path d="M 80 357.0 H 1050" stroke="#e3e8ed"/>
+<text x="68" y="362.0" text-anchor="end" font-family="Arial" font-size="12" fill="#526579">176</text>
+<path d="M 80 273.0 H 1050" stroke="#e3e8ed"/>
+<text x="68" y="278.0" text-anchor="end" font-family="Arial" font-size="12" fill="#526579">264</text>
+<path d="M 80 189.0 H 1050" stroke="#e3e8ed"/>
+<text x="68" y="194.0" text-anchor="end" font-family="Arial" font-size="12" fill="#526579">352</text>
+<path d="M 80 105.0 H 1050" stroke="#e3e8ed"/>
+<text x="68" y="110.0" text-anchor="end" font-family="Arial" font-size="12" fill="#526579">440</text>
+<path d="M 80.0 525 v 5" stroke="#506070"/>
+<text x="80.0" y="549" text-anchor="middle" font-family="Arial" font-size="12" fill="#526579">0</text>
+<path d="M 277.4 525 v 5" stroke="#506070"/>
+<text x="277.4" y="549" text-anchor="middle" font-family="Arial" font-size="12" fill="#526579">23</text>
+<path d="M 466.3 525 v 5" stroke="#506070"/>
+<text x="466.3" y="549" text-anchor="middle" font-family="Arial" font-size="12" fill="#526579">45</text>
+<path d="M 663.7 525 v 5" stroke="#506070"/>
+<text x="663.7" y="549" text-anchor="middle" font-family="Arial" font-size="12" fill="#526579">68</text>
+<path d="M 852.6 525 v 5" stroke="#506070"/>
+<text x="852.6" y="549" text-anchor="middle" font-family="Arial" font-size="12" fill="#526579">90</text>
+<path d="M 1050.0 525 v 5" stroke="#506070"/>
+<text x="1050.0" y="549" text-anchor="middle" font-family="Arial" font-size="12" fill="#526579">113</text>
+<text x="565.0" y="580" text-anchor="middle" font-family="Arial" font-size="14" fill="#34495e">Chunk</text>
+<text transform="translate(24 315.0) rotate(-90)" text-anchor="middle" font-family="Arial" font-size="14" fill="#34495e">Buffer after chunk (seconds)</text>
+<polyline points="80.00,513.96 88.66,510.52 97.32,507.11 105.98,503.70 114.64,500.31 123.30,496.84 131.96,493.40 140.62,489.90 149.29,486.39 157.95,482.85 166.61,479.31 175.27,475.76 183.93,472.23 192.59,468.71 201.25,465.20 209.91,461.67 218.57,458.10 227.23,454.53 235.89,450.96 244.55,447.40 253.21,443.83 261.88,440.22 270.54,436.62 279.20,433.00 287.86,429.36 296.52,425.73 305.18,422.10 313.84,418.48 322.50,414.83 331.16,411.18 339.82,407.54 348.48,403.90 357.14,400.28 365.80,396.65 374.46,393.03 383.12,389.41 391.79,385.76 400.45,382.10 409.11,378.44 417.77,374.78 426.43,371.11 435.09,367.48 443.75,363.83 452.41,360.19 461.07,356.54 469.73,352.88 478.39,349.22 487.05,345.55 495.71,341.90 504.38,338.31 513.04,334.70 521.70,331.09 530.36,327.48 539.02,323.83 547.68,320.27 556.34,316.69 565.00,313.33 573.66,309.93 582.32,306.37 590.98,302.75 599.64,299.20 608.30,295.60 616.96,291.99 625.62,288.31 634.29,284.65 642.95,280.99 651.61,277.34 660.27,273.69 668.93,270.04 677.59,266.40 686.25,262.77 694.91,259.11 703.57,255.44 712.23,251.75 720.89,248.09 729.55,244.42 738.21,240.75 746.88,237.09 755.54,233.46 764.20,229.85 772.86,226.32 781.52,222.67 790.18,219.07 798.84,215.56 807.50,212.05 816.16,208.61 824.82,205.10 833.48,201.49 842.14,197.97 850.80,194.51 859.46,190.94 868.12,187.51 876.79,184.07 885.45,180.53 894.11,176.99 902.77,173.40 911.43,169.79 920.09,166.16 928.75,162.56 937.41,158.96 946.07,155.34 954.73,151.71 963.39,148.09 972.05,144.49 980.71,140.89 989.38,137.29 998.04,133.71 1006.70,130.17 1015.36,126.61 1024.02,123.03 1032.68,119.48 1041.34,115.89 1050.00,112.22" fill="none" stroke="#2774ae" stroke-width="2.7"/>
+<path d="M 770 88 h 28" stroke="#2774ae" stroke-width="3"/><text x="805" y="93" font-family="Arial" font-size="13">Buffer</text>
+<rect x="880" y="80" width="12" height="12" fill="#d94b4b"/><text x="900" y="93" font-family="Arial" font-size="13">Rebuffer events</text>
+</svg>
